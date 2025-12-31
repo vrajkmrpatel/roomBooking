@@ -1,0 +1,63 @@
+.admin-tabs {
+  display: inline-flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding: 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.admin-tabs button {
+  padding: 12px 22px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+  border-radius: 999px;
+  color: rgba(226, 232, 240, 0.75);
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.admin-tabs button:hover {
+  color: #fff;
+}
+
+.admin-tabs button.active {
+  color: #fff;
+  background: linear-gradient(120deg, var(--primary-500), var(--accent-500));
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.35);
+}
+
+.admin-section {
+  margin-top: 24px;
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 12px;
+}
+
+.section-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-actions .btn {
+  flex: 1;
+  min-width: 140px;
+}
+

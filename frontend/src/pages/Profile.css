@@ -1,0 +1,49 @@
+.bookings-list {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booking-card {
+  margin-bottom: 0;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.booking-header h3 {
+  margin: 0;
+  color: var(--accent-300);
+  font-size: 1.25rem;
+}
+
+.booking-details {
+  margin-bottom: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.booking-details p {
+  margin-bottom: 4px;
+  color: rgba(226, 232, 240, 0.85);
+}
+
+.booking-details strong {
+  color: rgba(248, 250, 252, 0.95);
+}
+
+.booking-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+

@@ -1,0 +1,18 @@
+.container h2 {
+  margin-bottom: 24px;
+  color: #fff;
+  font-size: 2rem;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.4px;
+}
+
+.room-card h3 {
+  color: var(--accent-300);
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.room-details p {
+  color: rgba(226, 232, 240, 0.8);
+}
+
